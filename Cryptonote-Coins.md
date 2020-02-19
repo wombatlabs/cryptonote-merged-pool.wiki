@@ -29,4 +29,4 @@ List of cryptonote (Cryptonight) coins with their current Cryptonight algorithm 
 | [Superior Coin](https://superiorcoins.info/) | SUP | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/TheSuperiorCoin/TheSuperiorCoin) |
 | [Turtle Coin](https://turtlecoin.lol/) | TRTL | Cryptonight Light| 1 (Aeon v7) | [Daemon](https://github.com/turtlecoin/turtlecoin) |
 | [Ultranote](https://ultranote.org/) | XUN | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/xun-project/UltraNote) |
-| [Woolong](https://woolongs.com/) | WOO | Cryptonight Turtle | 2 | [Daemon](https://github.com/woolong-coin/woolong-coin) |
+| [Woolong](https://woolongs.com/) | WOO | Cryptonight Light | 1 (Aeon v7) | [Daemon](https://github.com/woolong-coin/woolong-coin) |
