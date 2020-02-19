@@ -20,6 +20,7 @@ List of cryptonote (Cryptonight) coins with their current Cryptonight algorithm 
 | [ItaloCoin](https://www.italocoin.com/) | ITA | Cryptonight Heavy | None | [Daemon](https://github.com/italocoin-project/italocoin-core) |
 | [Karbo](https://karbo.io/) | KRB | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/seredat/karbowanec) |
 | [Loki](https://loki.network/) | LOK | Cryptonight Heavy | None | [Daemon](https://github.com/loki-project/loki) |
+| [Mangocoin](https://mangocoin.online) | MNG | Cryptonight Turtle | 2 | [Daemon](https://github.com/mangocoinproject/mangcoin)|
 | [Masari](https://getmasari.org/) | MSR | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/masari-project/masari) |
 | [Monero](https://monero.org/) | XMR | Cryptonight  | 1 (Monero v7) | [Daemon](https://github.com/monero-project/monero) |
 | [QwertyCoin](https://qwertycoin.org/) | QWC | Cryptonight | 0 (Original) | [Daemon](https://github.com/qwertycoin-org/qwertycoin) |
@@ -28,3 +29,4 @@ List of cryptonote (Cryptonight) coins with their current Cryptonight algorithm 
 | [Superior Coin](https://superiorcoins.info/) | SUP | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/TheSuperiorCoin/TheSuperiorCoin) |
 | [Turtle Coin](https://turtlecoin.lol/) | TRTL | Cryptonight Light| 1 (Aeon v7) | [Daemon](https://github.com/turtlecoin/turtlecoin) |
 | [Ultranote](https://ultranote.org/) | XUN | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/xun-project/UltraNote) |
+| [Woolong](https://woolongs.com/) | WOO | Cryptonight Turtle | 2 | [Daemon](https://github.com/woolong-coin/woolong-coin) |
